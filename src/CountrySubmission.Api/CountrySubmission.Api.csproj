@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CountrySubmission.Application\CountrySubmission.Application.csproj" />
+    <ProjectReference Include="..\CountrySubmission.Infrastructure\CountrySubmission.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
